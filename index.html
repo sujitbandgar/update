@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Sujit</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    #message {
+      font-size: 24px;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome Sujit</h1>
+  <div id="message">Click the button to update content!</div>
+  <button id="updateBtn">Update Content</button>
+
+  <script>
+    // Get references to DOM elements
+    const messageDiv = document.getElementById("message");
+    const updateBtn = document.getElementById("updateBtn");
+
+    // Add event listener to the button
+    updateBtn.addEventListener("click", function() {
+      // Update the content dynamically
+      messageDiv.textContent = "Hello Sujit! The content has been updated 🎉";
+    });
+  </script>
+</body>
+</html>
