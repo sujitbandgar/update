@@ -27,14 +27,26 @@
   <button id="updateBtn">Update Content</button>
 
   <script>
-    // Get references to DOM elements
+    // Array of messages to cycle through
+    const messages = [
+      "Hello Sujit! The content has been updated 🎉",
+      "Keep clicking, Sujit! More updates coming 🚀",
+      "Dynamic webpages are fun, right? 😎",
+      "You’re awesome, Sujit! ✨",
+      "Last update… or is it? 😉"
+    ];
+
+    let index = 0; // Track which message to show
+
     const messageDiv = document.getElementById("message");
     const updateBtn = document.getElementById("updateBtn");
 
-    // Add event listener to the button
     updateBtn.addEventListener("click", function() {
-      // Update the content dynamically
-      messageDiv.textContent = "Hello Sujit! The content has been updated 🎉";
+      // Update text with the next message
+      messageDiv.textContent = messages[index];
+
+      // Move to the next message, loop back if at the end
+      index = (index + 1) % messages.length;
     });
   </script>
 </body>
